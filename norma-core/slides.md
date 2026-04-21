@@ -3,7 +3,7 @@
 <!-- npx reveal-md --host 0.0.0.0 --port 5252 --highlight-theme github --theme solarized slides.md -o ouput.html -->
 
 Physical operations platform
-![logo](static/logo.png)<!-- .element: style="width: 50%" -->
+![logo](static/logo-black.png)<!-- .element: style="width: 50%" -->
 
 ---
 
