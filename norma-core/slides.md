@@ -3,6 +3,7 @@
 <!-- npx reveal-md --host 0.0.0.0 --port 5252 --highlight-theme github --theme solarized slides.md -o ouput.html -->
 
 Physical operations platform
+![logo](static/logo.png)<!-- .element: style="width: 50%" -->
 
 ---
 
@@ -10,37 +11,30 @@ Physical operations platform
 
 Development-first experience.
 
----
-
-- **Just works**: Zero dependencies, zero pain.
-- **Lightweight**: Deploy on anything from a Raspberry Pi to a workstation.
-- **Every bit matters**: We save the entire stack of data.
+Simple. Accessible. Complete.
 
 ---
 
 ### Resilient Plug & Play
 
-- **Instant Discovery**: SO101, ElRobot, and UVC cameras initialize on contact.
-- **Hot-Swappable**: Disconnect/Connect without system crashes or reboots.
-- **Auto-Resume**: Data capture continues the millisecond you re-plug.
+- **Instant Discovery**
+- **Hot-Swappable**
+- **Auto-Resume**
 
 ---
 
 ### The Data Pipeline
 
-- **Max Speed**: Raw sensor capture with zero throttling
-- **High Performance**: Optimized TCP/Shared Memory for fast inference
-- **NormFS Storage**: Local compression and encryption
-- **Cloud Storage**: synchronization for long-term archival and fleet-wide analysis
+Sensors → RAM → NormFS → Cloud
 
 ---
 
 ### NormFS – Robotics-First Database
 
-- **High-Frequency Capture**: every byte from all available sensors.
-- **Dataset "Views"**: Instead of moving files, create a virtual view over recorded history.
-- **Comprehensive Telemetry**: Track not just position, but motor temperatures, current spikes, and bus latency for deep debugging.
-- **Full Lifetime History**: Every second of the robot's life is searchable and replayable.
+- **Captures every byte, all sensors**
+- **Datasets as views, not copies**
+- **Full telemetry: temps, currents, bus latency**
+- **Every second searchable**
 
 ---
 
@@ -53,22 +47,69 @@ Development-first experience.
 
 ---
 
-### Supported robots/sensors: 
+### Hardware
 
-- LeRobot SO101
-- ElRobot
-- uvc usb cameras
-- [in progress] ip cameras
-- [in progress] OpenArm
-- [in progress] ROS2 compatibility layer
+### Supported robots & sensors
+
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px;">
+
+  <div style="padding: 24px 16px; border: 2px solid #657b83; border-radius: 12px; text-align: center;">
+    <div style="font-size: 64px; line-height: 1;">🦾</div>
+    <div style="font-weight: 600; margin-top: 12px; font-size: 20px;">LeRobot SO101</div>
+  </div>
+
+  <div style="padding: 24px 16px; border: 2px solid #657b83; border-radius: 12px; text-align: center;">
+    <div style="font-size: 64px; line-height: 1;">🤖</div>
+    <div style="font-weight: 600; margin-top: 12px; font-size: 20px;">ElRobot</div>
+  </div>
+
+  <div style="padding: 24px 16px; border: 2px solid #657b83; border-radius: 12px; text-align: center;">
+    <div style="font-size: 64px; line-height: 1;">📷</div>
+    <div style="font-weight: 600; margin-top: 12px; font-size: 20px;">UVC cameras</div>
+  </div>
+
+  <div style="padding: 24px 16px; border: 2px dashed #93a1a1; border-radius: 12px; text-align: center; opacity: 0.65;">
+    <div style="font-size: 64px; line-height: 1;">📹</div>
+    <div style="font-weight: 600; margin-top: 12px; font-size: 20px;">IP cameras</div>
+    <div style="font-size: 14px; margin-top: 4px;">coming soon</div>
+  </div>
+
+  <div style="padding: 24px 16px; border: 2px dashed #93a1a1; border-radius: 12px; text-align: center; opacity: 0.65;">
+    <div style="font-size: 64px; line-height: 1;">💪</div>
+    <div style="font-weight: 600; margin-top: 12px; font-size: 20px;">OpenArm</div>
+    <div style="font-size: 14px; margin-top: 4px;">coming soon</div>
+  </div>
+
+  <div style="padding: 24px 16px; border: 2px dashed #93a1a1; border-radius: 12px; text-align: center; opacity: 0.65;">
+    <div style="font-size: 64px; line-height: 1;">🔌</div>
+    <div style="font-weight: 600; margin-top: 12px; font-size: 20px;">ROS2 layer</div>
+    <div style="font-size: 14px; margin-top: 4px;">coming soon</div>
+  </div>
+
+</div>
 
 ---
 
 ### Developer API
 
-- **Unified Access**: Live and historical data available through a single API.
-- **Eventbus Architecture**: Subscribe, Read, and Write with ease.
-- **Protobuf Powered**: Fast, structured, and consistent data wrapping.
+<div style="display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: center; margin-top: 40px;">
+
+  <div style="display: flex; flex-direction: column; gap: 28px; text-align: left;">
+    <div>
+      <div style="font-size: 26px; font-weight: 600;">One API</div>
+      <div style="font-size: 18px; opacity: 0.7;">Live + historical, same surface.</div>
+    </div>
+    <div>
+      <div style="font-size: 26px; font-weight: 600;">Event bus</div>
+      <div style="font-size: 18px; opacity: 0.7;">Subscribe, read, write.</div>
+    </div>
+    <div>
+      <div style="font-size: 26px; font-weight: 600;">Protobuf</div>
+      <div style="font-size: 18px; opacity: 0.7;">Fast, typed, consistent.</div>
+    </div>
+  </div>
+
+<div>
 
 ---
 
@@ -78,16 +119,26 @@ Write to hello@normacore.dev with contact and project details and we can send yo
 
 ---
 
-### Hardware
-
-- ElRobot: 7+1 DoF, fully 3D-printed, ~$220, ~14h print time
-- Parallel jaw gripper: modular, works with LeRobot SO-101
-- Leader + follower arms for teleoperation / imitation learning out of the box
-
----
-
 ### Links
 
-- **GitHub**: https://github.com/norma-core/norma-core
-- **X**: https://x.com/norma_core_dev
-- **LinkedIn**: https://www.linkedin.com/company/normacore
+<div style="display: flex; justify-content: center; gap: 40px; margin-top: 40px;">
+
+  <div style="text-align: center;">
+    <img src="./static/x.png" alt="X QR" style="width: 280px; height: 280px; background: white; padding: 12px; border-radius: 8px;">
+    <div style="margin-top: 12px; font-size: 22px; font-weight: 600;">X</div>
+    <div style="font-size: 16px; opacity: 0.75;">@norma_core_dev</div>
+  </div>
+
+  <div style="text-align: center;">
+    <img src="./static/github.png" alt="GitHub QR" style="width: 280px; height: 280px; background: white; padding: 12px; border-radius: 8px;">
+    <div style="margin-top: 12px; font-size: 22px; font-weight: 600;">GitHub</div>
+    <div style="font-size: 16px; opacity: 0.75;">norma-core/norma-core</div>
+  </div>
+
+  <div style="text-align: center;">
+    <img src="./static/linkedin.png" alt="LinkedIn QR" style="width: 280px; height: 280px; background: white; padding: 12px; border-radius: 8px;">
+    <div style="margin-top: 12px; font-size: 22px; font-weight: 600;">LinkedIn</div>
+    <div style="font-size: 16px; opacity: 0.75;">normacore</div>
+  </div>
+
+</div>
